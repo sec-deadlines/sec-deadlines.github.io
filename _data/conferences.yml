@@ -95,7 +95,7 @@
     - "2026-08-03 23:59"
     - "2026-10-15 23:59"
     - "2027-01-28 23:59"
-  date: TBA
+  date: September 13-17
   place: Tokyo, Japan
   tags: [SEC, PRIV, CONF, CORE-A]
 
@@ -902,7 +902,7 @@
 
 - name: SaTML
   year: 2027
-  date: TBD
+  date: May 3–6
   description: IEEE Conference on Secure and Trustworthy Machine Learning
   link: https://satml.org/
   deadline: ["2026-09-29 23:59"]
