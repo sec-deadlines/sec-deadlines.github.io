@@ -1050,13 +1050,13 @@
 
 - name: ACNS-ISC
   description: ACNS Workshop on Intelligent and Secure Computing
-  year: 2026
-  link: https://acns-isc.github.io/2026/index.html
-  deadline: ["2026-03-20 23:59"]
-  comment: In conjunction with ACNS 2026
-  date: June 2026
-  place: Stony Brook University, NY, USA
-  tags: [SEC, SHOP, OTHERS]
+  year: 2027
+  link: https://acns-isc2027.github.io/
+  deadline: ["2027-02-19 23:59"]
+  comment: In conjunction with ACNS 2027
+  date: TBA (June 28 - July 1)
+  place: Egham, United Kingdom
+  tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: SCI
   description: ACNS Workshop on Secure Cryptographic Implementation
