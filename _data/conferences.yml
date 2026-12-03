@@ -1612,12 +1612,12 @@
 
 - name: ACM SaT-CPS
   description: ACM Workshop on Secure and Trustworthy Cyber Physical Systems
-  year: 2026
+  year: 2027
   comment: Co-Located with ACM Conference on Data and Application Security and Privacy (CODASPY).
-  link: https://sites.google.com/view/sat-cps2026/
-  deadline: ["2026-03-10 23:59"]
-  date: June 25
-  place: Frankfurt, Germany
+  link: https://sites.google.com/view/sat-cps2027
+  deadline: ["2027-02-01 23:59"]
+  date: June 14
+  place: 	Fort Collins, CO, USA
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: APKC
