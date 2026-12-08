@@ -2243,3 +2243,11 @@
   place: Hangzhou, China
   tags: [SEC, CONF, OTHERS]
 
+- name: SecDev
+  description: ACM Secure Development Conference (SecDev) Research papers
+  year: 2027
+  link: https://conf.researchr.org/home/secdev-2027
+  deadline: ["2027-01-29 23:59"]
+  date: July 12-13
+  place: Shenzhen, China
+  tags: [SEC, PRIV, CONF, OTHERS]
