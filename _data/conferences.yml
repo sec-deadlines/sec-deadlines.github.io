@@ -919,15 +919,6 @@
   place: Aarhus, Denmark
   tags: [SEC, PRIV, CONF, CORE-C]
 
-- name: SecDev
-  year: 2026
-  description: Secure Development Conference
-  link: https://conf.researchr.org/home/secdev-2026
-  deadline: ["2026-02-05 23:59"]
-  date: "July 5-6"
-  place: Montreal, Canada
-  tags: [SEC, PRIV, CONF, OTHERS]
-
 - name: TPS-ISA
   year: 2026
   description: IEEE International Conference on Trust, Privacy and Security in Intelligent Systems, and Applications
@@ -2243,3 +2234,12 @@
   place: Hangzhou, China
   tags: [SEC, CONF, OTHERS]
 
+- name: SecDev
+  year: 2027
+  description: ACM Secure Development Conference (SecDev)
+  link: https://conf.researchr.org/home/secdev-2027
+  comment: Co-located with ACM/SIGSOFT FSE 2027
+  deadline: ["2027-01-29 23:59"]
+  date: July 12-13
+  place: Shenzhen, China
+  tags: [SEC, PRIV, CONF, OTHERS]
