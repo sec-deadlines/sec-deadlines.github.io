@@ -1,5 +1,5 @@
-# Security and Privacy
-  
+# Security and Privacy  
+
 - name: S&P (Oakland)
   year: 2027
   date: May 17-20
@@ -975,6 +975,17 @@
   tags: [SEC, CRYPTO, CONF, OTHERS]
 
 # Workshops
+
+- name: AD&D
+  year: 2027
+  description: Workshop on Active Defense and Deception
+  link: https://adnd.work/
+  deadline: ["2027-02-27 23:59"]
+  comment: Co-located with IEEE EuroS&P’27
+  date: July 9, 2027
+  place: Madrid, Spain
+  tags: [SEC, SHOP, OTHERS]
+  
 - name: HumSec
   description: Workshop on Human-Targeted Cyber Threats and Defenses
   year: 2026
