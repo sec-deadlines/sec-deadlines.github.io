@@ -1102,13 +1102,13 @@
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: EnergySP
-  description: ACM SIGEnergy Workshop on Cybersecurity and Privacy of Energy Systems
-  year: 2026
+  description: ACM SIGEnergy-SIGSAC Workshop on Cybersecurity and Privacy of Energy Systems
+  year: 2027
   link: https://energysp.github.io/
-  deadline: ["2026-04-05 23:59"]
-  comment: In conjunction with ACM eEnergy 2026
-  date: June 22
-  place: Banff, Canada
+  deadline: ["2027-03-02 23:59"]
+  comment: Co-located with AsiaCCS 2027
+  date: July 13
+  place: Macau, China
   tags: [SEC, SHOP, OTHERS, PRIV]
 
 - name: WoRMA
