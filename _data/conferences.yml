@@ -2254,3 +2254,15 @@
   date: July 12-13
   place: Shenzhen, China
   tags: [SEC, PRIV, CONF, OTHERS]
+
+- name: AIF
+  description: First International Workshop on AI Forensics
+  year: 2027
+  comment: Co-located with IEEE S&P 2027. Mandatory abstract registration by February 5, 2027 (AoE).
+  link: https://aiforensicsworkshop.com/
+  deadline: ["2027-02-12 23:59"]
+  date: May 20
+  place: Montreal, Canada
+  tags: [SEC, SHOP, OTHERS]
+
+  
