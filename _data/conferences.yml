@@ -538,13 +538,13 @@
 
 - name: ARES
   description: International Conference on Availability, Reliability and Security
-  year: 2026
+  year: 2027
   link: https://www.ares-conference.eu/
   dblp: https://dblp.org/db/conf/IEEEares/index.html
-  deadline: ["2026-03-09 23:59"]
-  note: "Abstract registration deadline March 2, 2026."
+  deadline: ["2027-03-11 23:59"]
+  note: "Abstract registration deadline March 4, 2027."
   date: August 24–27
-  place: Linköping, Sweden
+  place: Venice, Italy
   tags: [SEC, PRIV, CONF, CORE-B]
 
 - name: CODASPY
