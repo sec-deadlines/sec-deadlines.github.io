@@ -1275,6 +1275,17 @@
   place: Seoul, South Korea
   tags: [SEC, SHOP, OTHERS]
 
+- name: QSec
+  description: Quantum Security and Privacy Workshop
+  year: 2027
+  link: https://khwarizmilab.github.io/qsec/
+  comment: Co-located with NDSS Symposium
+  deadline:
+    - "2027-01-08 23:59"
+  date: March 22
+  place: Seoul, South Korea
+  tags: [SEC, PRIV, CRYPTO, SHOP, OTHERS]
+
 - name: USEC
   description: Workshop on Usable Security and Privacy
   year: 2027
