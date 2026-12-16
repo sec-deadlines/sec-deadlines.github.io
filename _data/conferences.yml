@@ -415,9 +415,9 @@
   link: https://ches.iacr.org/2027/
   dblp: https://dblp.org/db/journals/tches/index.html
   deadline:
-    - "2026-07-15 23:59"
-    - "2026-10-15 23:59"
-    - "2027-02-15 23:59"
+    - "%Y-07-15 23:59"
+    - "%Y-10-15 23:59"
+    - "%y-02-15 23:59"
   comment: TCHES 2027 Issue 3 moved to February 15, 2027 (AoE); Issue 4 (April 15) cancelled.
   date: September 6–9
   place: Cancún, Mexico
