@@ -269,12 +269,12 @@
 
 - name: Crypto
   description: International Cryptology Conference
-  year: 2026
-  link: https://crypto.iacr.org/2026/
+  year: 2027
+  link: https://crypto.iacr.org/2027/
   dblp: https://dblp.org/db/conf/crypto/index.html
-  deadline: ["2026-02-12 23:59"]
-  timezone: Etc/GMT+8
-  date: August 17-20
+  deadline: ["2027-02-11 23:59"]
+  comment: Mandatory paper registration deadline February 4, 2027 (AoE).
+  date: August 16-19
   place: Santa Barbara, CA, USA
   tags: [CRYPTO, CONF, ASTAR]
 
@@ -417,9 +417,8 @@
   deadline:
     - "%Y-07-15 23:59"
     - "%Y-10-15 23:59"
-    - "%y-01-15 23:59"
-    - "%y-04-15 23:59"
-  comment: Rolling deadline every quarter
+    - "%y-02-15 23:59"
+  comment: TCHES 2027 Issue 3 moved to February 15, 2027 (AoE); Issue 4 (April 15) cancelled.
   date: September 6–9
   place: Cancún, Mexico
   tags: [CRYPTO, CONF, JRN, CORE-A]
@@ -758,6 +757,7 @@
   year: 2027
   link: https://conf.researchr.org/home/ase-2027
   deadline: ["2027-03-10 23:59"]
+  comment: Abstract submission deadline March 4, 2027.
   date: October 24 - 28 
   place: El Paso, Texas, United States
   tags: [SEC, CONF, ASTAR]
