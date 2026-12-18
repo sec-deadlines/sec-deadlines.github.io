@@ -216,13 +216,13 @@
 
 - name: SOUPS
   description: Symposium on Usable Privacy and Security
-  year: 2026
-  link: https://soups.page/
+  year: 2027
+  link: https://www.usenix.org/conference/soups2027
   dblp: https://dblp.org/db/conf/soups/index.html
-  deadline: ["2026-02-19 23:59"]
+  deadline: ["2027-02-25 23:59"]
   comment: Abstract registration required (1 week before deadline AoE).
-  date: August 23-26
-  place: Hannover, Germany
+  date: August 8-10
+  place: Denver, CO, USA
   tags: [SEC, PRIV, CONF, CORE-A]
 
 - name: EuroUSEC
