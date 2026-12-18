@@ -2277,3 +2277,15 @@
   tags: [SEC, SHOP, OTHERS]
 
   
+
+- name: SECURE-AGRO
+  description: 2nd International Workshop on Cybersecure, Reliable, and Equitable Smart Agriculture
+  year: 2027
+  link: https://cybersciencelab.com/events/workshop-secure-agro/secure-agro-2027/
+  deadline: ["2027-03-15 23:59"]
+  date: May 24-27
+  place: Toronto, Canada
+  comment: Co-located with IEEE CCECE 2027. Exact workshop day to be announced.
+  tags: [SEC, PRIV, SHOP]
+
+  
