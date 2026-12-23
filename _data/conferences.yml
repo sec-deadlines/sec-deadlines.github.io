@@ -1371,6 +1371,17 @@
   place: Venice, Italy
   tags: [SEC, SHOP, OTHERS]
 
+- name: BAR
+  year: 2027
+  date: "March 26"
+  description: Workshop on Binary Analysis Research
+  link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-bar/
+  deadline:
+    - "2027-02-02 23:59"
+  place: Seoul, Republic of Korea
+  comment: Co-located with NDSS Symposium
+  tags: [SEC, SHOP, OTHERS]
+
 - name: FUZZING
   year: 2026
   date: "February 27"
@@ -1586,12 +1597,12 @@
 
 - name: FutureG
   description: Workshop on Security and Privacy of Next-Generation Networks
-  year: 2026
-  link: https://www.ndss-symposium.org/ndss2026/submissions/cfp-futureg/
-  deadline: ["2026-01-06 23:59"]
+  year: 2027
+  link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-futureg/
+  deadline: ["2027-01-08 23:59"]
   comment: Co-located with NDSS Symposium
-  date: February 23
-  place: San Diego, California, USA
+  date: March 22
+  place: Seoul, Republic of Korea
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: CloudResIOT
