@@ -2287,8 +2287,6 @@
   place: Montreal, Canada
   tags: [SEC, SHOP, OTHERS]
 
-  
-
 - name: SECURE-AGRO
   description: 2nd International Workshop on Cybersecure, Reliable, and Equitable Smart Agriculture
   year: 2027
@@ -2299,4 +2297,12 @@
   comment: Co-located with IEEE CCECE 2027. Exact workshop day to be announced.
   tags: [SEC, PRIV, SHOP]
 
-  
+- name: RSSRail
+  description: 7th International Conference on Reliability, Safety, and Security of Railway Systems
+  year: 2027
+  link: https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/home_node.html
+  deadline: ["2027-02-12 23:59"]
+  date: June 02-04
+  place: Dresden, Germany
+  comment: Abstract registration required (1 week before deadline AoE).
+  tags: [SEC, CONF, OTHERS]
