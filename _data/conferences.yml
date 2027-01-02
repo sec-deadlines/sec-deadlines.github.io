@@ -21,7 +21,7 @@
   deadline:
     - "2027-01-15 23:59"
     - "2027-04-19 23:59"
-  comment: Based on draft CFP. Abstract registration required (Jan. 11 for cycle1, Apr. 12 for cycle 2). 
+  comment: Abstract registration required (Jan. 11 for cycle1, Apr. 12 for cycle 2). 
   date: October 11-15
   place: Atlanta, GA, USA
   tags: [SEC, PRIV, CONF, ASTAR, TOP4]
@@ -1818,7 +1818,7 @@
   tags: [SEC, PRIV, SHOP, OTHERS]
 
 - name: Data4SoftSec
-  description: The 1st Workshop on Datasets for Software Security
+  description: Workshop on Datasets for Software Security
   year: 2026
   link: https://data4softsec26.ieee-security.org
   comment: Co-located with IEEE S&P 2026
@@ -2248,7 +2248,7 @@
   tags: [SEC, CONF, OTHERS]
 
 - name: SPAIML
-  description: 2nd International Workshop on Security and Privacy-Preserving AI/ML
+  description: International Workshop on Security and Privacy-Preserving AI/ML
   year: 2027
   comment: In conjunction with ACM TRUST 2027.
   link: https://spaiml.com/2027
@@ -2288,7 +2288,7 @@
   tags: [SEC, SHOP, OTHERS]
 
 - name: SECURE-AGRO
-  description: 2nd International Workshop on Cybersecure, Reliable, and Equitable Smart Agriculture
+  description: International Workshop on Cybersecure, Reliable, and Equitable Smart Agriculture
   year: 2027
   link: https://cybersciencelab.com/events/workshop-secure-agro/secure-agro-2027/
   deadline: ["2027-03-15 23:59"]
